@@ -1,0 +1,24 @@
+{
+  "eval_api_url": "https://hackathon.intellemma.ru",
+  "eval_api_key": "hlLTrXUTdmJWRZJ4TzLlnFVYikMbw_KFEugMuZTTE1Q",
+  "dataset_id": "mtbench101",
+  "num_examples": 5,
+  "split": "train",
+  "seed": 42,
+  "judge_id": "golden_semantic_match_v1",
+  "agent_prompt": "Ты полезный ассистент.",
+  "models": {
+    "model": {
+      "name": "openai/gpt-oss-20b",
+      "temperature": 0.7,
+      "max_tokens": 1000,
+      "base_url": "https://provider.intellemma.ru/v1"
+    },
+    "judge": {
+      "name": "openai/gpt-oss-20b",
+      "temperature": 0.0,
+      "max_tokens": 1500,
+      "base_url": "https://provider.intellemma.ru/v1"
+    }
+  }
+}
